@@ -1,4 +1,8 @@
 venv/
 node_modules/
 .env
+*.env.local
+__pycache__/
+*.pyc
 notes_db/
+dist/
